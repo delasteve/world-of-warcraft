@@ -1,4 +1,4 @@
-## Interface: 120100
+## Interface: 120107
 ## Title: Premade Groups Filter - EllesmereUI Skin
 ## Version: 1.1.0
 ## Author: delasteve
