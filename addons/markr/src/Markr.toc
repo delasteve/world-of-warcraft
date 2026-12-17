@@ -1,4 +1,4 @@
-## Interface: 120100, 120005
+## Interface: 120107
 ## Title: Markr
 ## Notes: Build a world marker sequence, drop it from one hotkey, and switch presets when the plan changes.
 ## Author: delasteve
